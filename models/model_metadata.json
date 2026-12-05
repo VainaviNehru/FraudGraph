@@ -1,0 +1,17 @@
+{
+    "threshold": 0.982667,
+    "feature_names": [
+        "step",
+        "amount",
+        "oldbalanceOrg",
+        "oldbalanceDest",
+        "type_CASH_IN",
+        "type_CASH_OUT",
+        "type_DEBIT",
+        "type_PAYMENT",
+        "type_TRANSFER",
+        "historical_receiver_tx_count"
+    ],
+    "scale_pos_weight": 1224.250343123799,
+    "model_type": "XGBoost Receiver-History Enhanced Fraud Detection"
+}

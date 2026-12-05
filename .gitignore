@@ -1,0 +1,57 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+
+data/raw/
+data/*.csv
+
+models/*.pkl
+
+*.db
+*.sqlite
+*.sqlite3
+
+.streamlit/secrets.toml
+.DS_Store
+
+# Old application backups
+app_backup_phase17.py/
+app_backup_phase18.py/
+app_backup_phase19.py/
+app_backup_phase22.py.py
+app_backup_phase23.py.py
+app_backup_phase28.py.py
+app_backup_phase29.py.py
+
+
+# Generated investigation reports
+reports/
+
+# Temporary test datasets
+test_cluster.csv
+fraudgraph_cluster_2_transactions.csv
+
+
+# Old code copies
+app_code.txt
+README.txt.txt
+
+# App temporary files
+app/__pycache__/
+app/test_*.csv
+
+# Older root-level application copy
+/app.py
+
+# Include required trained model artifacts
+!models/*.pkl
+
+# Older application backups
+app/app_backup_phase23.py
+app/app_backup_phase23_integrated.py
+
+app/.gitignore
